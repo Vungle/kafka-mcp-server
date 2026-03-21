@@ -1,0 +1,220 @@
+{
+  "generated": "2026-03-20T03:16:46Z",
+  "module": "",
+  "packages": [
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "rel_dir": "cmd",
+      "variables": [
+        {
+          "name": "Version",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/config",
+      "rel_dir": "config",
+      "types": [
+        {
+          "name": "Config",
+          "kind": "struct"
+        }
+      ],
+      "functions": [
+        {
+          "name": "LoadConfig",
+          "signature": "func() github.com/tuannvm/kafka-mcp-server/config.Config"
+        }
+      ]
+    },
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "rel_dir": "kafka",
+      "types": [
+        {
+          "name": "Client",
+          "kind": "struct",
+          "methods": [
+            {
+              "name": "ProduceMessage",
+              "signature": "func(ctx context.Context, topic string, key []byte, value []byte) error"
+            },
+            {
+              "name": "ConsumeMessages",
+              "signature": "func(ctx context.Context, topics []string, maxMessages int) ([]github.com/tuannvm/kafka-mcp-server/kafka.Message, error)"
+            },
+            {
+              "name": "ListTopics",
+              "signature": "func(ctx context.Context) ([]string, error)"
+            },
+            {
+              "name": "ListBrokers",
+              "signature": "func(ctx context.Context) ([]string, error)"
+            },
+            {
+              "name": "DescribeTopic",
+              "signature": "func(ctx context.Context, topicName string) (*github.com/tuannvm/kafka-mcp-server/kafka.TopicMetadata, error)"
+            },
+            {
+              "name": "ListConsumerGroups",
+              "signature": "func(ctx context.Context) ([]github.com/tuannvm/kafka-mcp-server/kafka.ConsumerGroupInfo, error)"
+            },
+            {
+              "name": "DescribeConsumerGroup",
+              "signature": "func(ctx context.Context, groupID string, includeOffsets bool) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConsumerGroupResult, error)"
+            },
+            {
+              "name": "DescribeConfigs",
+              "signature": "func(ctx context.Context, resourceType github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, resourceName string, configKeys []string) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConfigsResult, error)"
+            },
+            {
+              "name": "GetClusterOverview",
+              "signature": "func(ctx context.Context) (*github.com/tuannvm/kafka-mcp-server/kafka.ClusterOverviewResult, error)"
+            },
+            {
+              "name": "Close",
+              "signature": "func()"
+            },
+            {
+              "name": "StringToResourceType",
+              "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)"
+            }
+          ]
+        },
+        {
+          "name": "ClusterOverviewResult",
+          "kind": "struct"
+        },
+        {
+          "name": "ConfigEntry",
+          "kind": "struct"
+        },
+        {
+          "name": "ConfigResourceType",
+          "kind": "alias",
+          "methods": [
+            {
+              "name": "ToKmsgResourceType",
+              "signature": "func() github.com/twmb/franz-go/pkg/kmsg.ConfigResourceType"
+            },
+            {
+              "name": "String",
+              "signature": "func() string"
+            }
+          ]
+        },
+        {
+          "name": "ConsumerGroupInfo",
+          "kind": "struct"
+        },
+        {
+          "name": "DescribeConfigsResult",
+          "kind": "struct"
+        },
+        {
+          "name": "DescribeConsumerGroupResult",
+          "kind": "struct"
+        },
+        {
+          "name": "GroupMemberInfo",
+          "kind": "struct"
+        },
+        {
+          "name": "KafkaClient",
+          "kind": "interface"
+        },
+        {
+          "name": "Message",
+          "kind": "struct"
+        },
+        {
+          "name": "PartitionMetadata",
+          "kind": "struct"
+        },
+        {
+          "name": "PartitionOffsetInfo",
+          "kind": "struct"
+        },
+        {
+          "name": "TopicMetadata",
+          "kind": "struct"
+        }
+      ],
+      "functions": [
+        {
+          "name": "NewClient",
+          "signature": "func(cfg github.com/tuannvm/kafka-mcp-server/config.Config) (*github.com/tuannvm/kafka-mcp-server/kafka.Client, error)"
+        },
+        {
+          "name": "StringToResourceType",
+          "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)"
+        }
+      ],
+      "constants": [
+        {
+          "name": "ConfigResourceTypeBroker",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "4"
+        },
+        {
+          "name": "ConfigResourceTypeClientQuota",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "7"
+        },
+        {
+          "name": "ConfigResourceTypeGroup",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "3"
+        },
+        {
+          "name": "ConfigResourceTypeTopic",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "2"
+        },
+        {
+          "name": "ConfigResourceTypeUnknown",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "0"
+        },
+        {
+          "name": "ConfigResourceTypeUser",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "rel_dir": "mcp",
+      "types": [
+        {
+          "name": "ResourceContentsFunc",
+          "kind": "alias"
+        }
+      ],
+      "functions": [
+        {
+          "name": "NewMCPServer",
+          "signature": "func(name string, version string) *github.com/mark3labs/mcp-go/server.MCPServer"
+        },
+        {
+          "name": "RegisterPrompts",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient)"
+        },
+        {
+          "name": "RegisterResources",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient)"
+        },
+        {
+          "name": "RegisterTools",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient, cfg github.com/tuannvm/kafka-mcp-server/config.Config)"
+        },
+        {
+          "name": "Start",
+          "signature": "func(ctx context.Context, s *github.com/mark3labs/mcp-go/server.MCPServer, cfg github.com/tuannvm/kafka-mcp-server/config.Config) error"
+        }
+      ]
+    }
+  ]
+}

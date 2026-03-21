@@ -1,0 +1,3159 @@
+{
+  "generated": "2026-03-20T03:16:48Z",
+  "module": "",
+  "total_edges": 338,
+  "total_functions": 172,
+  "edges": [
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/config"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "syscall.init",
+      "callee_pkg": "syscall"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "os/signal.init",
+      "callee_pkg": "os/signal"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "os.init",
+      "callee_pkg": "os"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "log/slog.init",
+      "callee_pkg": "log/slog"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "context.init",
+      "callee_pkg": "context"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "os/signal.Notify",
+      "callee_pkg": "os/signal",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "os.Exit",
+      "callee_pkg": "os",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/cmd.main$1",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "context.WithCancel",
+      "callee_pkg": "context",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "context.Background",
+      "callee_pkg": "context",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.Start",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "log/slog.Info",
+      "callee_pkg": "log/slog",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/config.LoadConfig",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.NewMCPServer",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).Close",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "log/slog.Error",
+      "callee_pkg": "log/slog",
+      "caller_file": "cmd/main.go",
+      "caller_line": 18
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/cmd.main$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callee": "log/slog.Info",
+      "callee_pkg": "log/slog",
+      "caller_file": "cmd/main.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.LoadConfig",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "strings.Split",
+      "callee_pkg": "strings",
+      "caller_file": "config/config.go",
+      "caller_line": 27
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.LoadConfig",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "github.com/tuannvm/kafka-mcp-server/config.getEnv",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "caller_file": "config/config.go",
+      "caller_line": 27
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.LoadConfig",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "strings.ToLower",
+      "callee_pkg": "strings",
+      "caller_file": "config/config.go",
+      "caller_line": 27
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.LoadConfig",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "strconv.ParseBool",
+      "callee_pkg": "strconv",
+      "caller_file": "config/config.go",
+      "caller_line": 27
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.getEnv",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "os.LookupEnv",
+      "callee_pkg": "os",
+      "caller_file": "config/config.go",
+      "caller_line": 59
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "os.init",
+      "callee_pkg": "os"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "strconv.init",
+      "callee_pkg": "strconv"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/config",
+      "callee": "strings.init",
+      "callee_pkg": "strings"
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).Close",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).Close",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 996
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).AddConsumeTopics",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.FetchesRecordIter).Done",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(time.Time).UnixMilli",
+      "callee_pkg": "time",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.FetchesRecordIter).Next",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/kgo.Fetches).RecordIter",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/kgo.Fetches).Errors",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/kgo.Fetches).IsClientClosed",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).PollFetches",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 223
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/kmsg.ConfigSource).String",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewDescribeConfigsRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewDescribeConfigsRequestResource",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType).ToKmsgResourceType",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType).String",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "kafka/client.go",
+      "caller_line": 789
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).Request",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewDescribeGroupsRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 548
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.StringPtr",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequestTopic",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 396
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.DebugContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 883
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 334
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 334
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 334
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 334
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 334
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 479
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 479
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewListGroupsRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 479
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 479
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 479
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 276
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 276
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 276
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 276
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 276
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ProduceMessage",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).ProduceSync",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 208
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ProduceMessage",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/kgo.ProduceResults).FirstErr",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 208
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).StringToResourceType",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/tuannvm/kafka-mcp-server/kafka.StringToResourceType",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "kafka/client.go",
+      "caller_line": 1003
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewListOffsetsRequestTopicPartition",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).Request",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewOffsetFetchRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewListOffsetsRequestTopic",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.NewListOffsetsRequest",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).fetchGroupOffsetsAndLag",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 622
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).Close",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.SeedBrokers",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.ClientID",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.BasicLogger",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.WithLogger",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(*github.com/twmb/franz-go/pkg/kgo.Client).Ping",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "context.Background",
+      "callee_pkg": "context",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/sasl/plain.Auth).AsMechanism",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl/plain",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/sasl/scram.Auth).AsSha256Mechanism",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl/scram",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "(github.com/twmb/franz-go/pkg/sasl/scram.Auth).AsSha512Mechanism",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl/scram",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.NewClient",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.Info",
+      "callee_pkg": "log/slog",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.DialTLSConfig",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.DisableAutoCommit",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.ConsumeTopics",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.ConsumerGroup",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.NewClient",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.SASL",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo",
+      "caller_file": "kafka/client.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.StringToResourceType",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "kafka/resource_types.go",
+      "caller_line": 23
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "os.init",
+      "callee_pkg": "os"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "context.init",
+      "callee_pkg": "context"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "crypto/tls.init",
+      "callee_pkg": "crypto/tls"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "fmt.init",
+      "callee_pkg": "fmt"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "log/slog.init",
+      "callee_pkg": "log/slog"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kmsg.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kmsg"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/config"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kerr.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kerr"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/kgo.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/kgo"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/sasl/scram.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl/scram"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/sasl/plain.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl/plain"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "callee": "github.com/twmb/franz-go/pkg/sasl.init",
+      "callee_pkg": "github.com/twmb/franz-go/pkg/sasl"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.NewMCPServer",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.SetDefault",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/server.go",
+      "caller_line": 14
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.NewMCPServer",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.New",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/server.go",
+      "caller_line": 14
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.NewMCPServer",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.NewJSONHandler",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/server.go",
+      "caller_line": 14
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.NewMCPServer",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/server.NewMCPServer",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server",
+      "caller_file": "mcp/server.go",
+      "caller_line": 14
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/mark3labs/mcp-go/server.MCPServer).AddPrompt",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprint",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Fields",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Trim",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Join",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createSuccessResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatHealthStatus",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 30
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.ToUpper",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprint",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Fields",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Join",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Trim",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createSuccessResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatHealthStatus",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 98
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Trim",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Join",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Fields",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprint",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createSuccessResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 220
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.Join",
+      "callee_pkg": "strings",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strconv.ParseInt",
+      "callee_pkg": "strconv",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createSuccessResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/prompts.go",
+      "caller_line": 331
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/mark3labs/mcp-go/server.MCPServer).AddResource",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterResources",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 37
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.WithString",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.Required",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.Description",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.WithBoolean",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewTool",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/mark3labs/mcp-go/server.MCPServer).AddTool",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.WithArray",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.WithDescription",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 17
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ProduceMessage",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ConsumeMessages",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 52
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 104
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 104
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 104
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 104
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 104
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.MarshalIndent",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 127
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.MarshalIndent",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 162
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.MarshalIndent",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 193
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConfigs",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.MarshalIndent",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).StringToResourceType",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 238
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.MarshalIndent",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 294
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/tools.go",
+      "caller_line": 335
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.Start",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/server.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.Start",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/server.ServeStdio",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server",
+      "caller_file": "mcp/server.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.Start",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.Info",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/server.go",
+      "caller_line": 26
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.getHealthStatusString",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 70
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.extractURIQueryParameter",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strconv.ParseInt",
+      "callee_pkg": "strconv",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.addRecommendations",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 274
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.getTimestamp",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 97
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.extractURIQueryParameter",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*net/url.URL).Query",
+      "callee_pkg": "net/url",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 113
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.extractURIQueryParameter",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(net/url.Values).Get",
+      "callee_pkg": "net/url",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 113
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.extractURIQueryParameter",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "net/url.Parse",
+      "callee_pkg": "net/url",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 113
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.formatErrorResponse",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 22
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "time.Now",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 15
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(time.Time).Format",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 15
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Sprintf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 15
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(time.Time).UTC",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 15
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.getTimestamp",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "time.Now",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 74
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.getTimestamp",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(time.Time).Format",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 74
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.getTimestamp",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(time.Time).UTC",
+      "callee_pkg": "time",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 74
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.formatErrorResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 40
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 40
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.ErrorContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 91
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.Errorf",
+      "callee_pkg": "fmt",
+      "caller_file": "mcp/response_helpers.go",
+      "caller_line": 91
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.getHealthStatusString",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.getErrorString",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.getStatus",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 103
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "time.init",
+      "callee_pkg": "time"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "net/url.init",
+      "callee_pkg": "net/url"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strings.init",
+      "callee_pkg": "strings"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/mcp.init",
+      "callee_pkg": "github.com/mark3labs/mcp-go/mcp"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/mark3labs/mcp-go/server.init",
+      "callee_pkg": "github.com/mark3labs/mcp-go/server"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/config.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/config"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/kafka.init",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.init",
+      "callee_pkg": "encoding/json"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "os.init",
+      "callee_pkg": "os"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "strconv.init",
+      "callee_pkg": "strconv"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.init",
+      "callee_pkg": "log/slog"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "context.init",
+      "callee_pkg": "context"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.init",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "fmt.init",
+      "callee_pkg": "fmt"
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 20
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.clusterOverviewResource$1",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 20
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.consumerLagReportResource$1",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 20
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.healthCheckResource$1",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 20
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.InfoContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "encoding/json.Marshal",
+      "callee_pkg": "encoding/json",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "log/slog.WarnContext",
+      "callee_pkg": "log/slog",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.addRecommendations",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    },
+    {
+      "caller": "github.com/tuannvm/kafka-mcp-server/mcp.underReplicatedPartitionsResource$1",
+      "caller_pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "callee": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "callee_pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "caller_file": "mcp/resources.go",
+      "caller_line": 185
+    }
+  ],
+  "entry_points": [
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/cmd.main",
+      "package": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "file": "cmd/main.go",
+      "line": 18,
+      "callers": 0,
+      "callees": 15
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$2",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/prompts.go",
+      "line": 98,
+      "callers": 0,
+      "callees": 14
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$3",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/prompts.go",
+      "line": 220,
+      "callers": 0,
+      "callees": 13
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$1",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/prompts.go",
+      "line": 30,
+      "callers": 0,
+      "callees": 11
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterPrompts$4",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/prompts.go",
+      "line": 331,
+      "callers": 0,
+      "callees": 10
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$7",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 238,
+      "callers": 0,
+      "callees": 9
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$9",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 335,
+      "callers": 0,
+      "callees": 9
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$2",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 52,
+      "callers": 0,
+      "callees": 8
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/cmd.init",
+      "package": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "callers": 0,
+      "callees": 8
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$6",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 193,
+      "callers": 0,
+      "callees": 7
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$8",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 294,
+      "callers": 0,
+      "callees": 7
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$4",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 127,
+      "callers": 0,
+      "callees": 7
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$5",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 162,
+      "callers": 0,
+      "callees": 7
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListBrokers",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 334,
+      "callers": 0,
+      "callees": 5
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$1",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 26,
+      "callers": 0,
+      "callees": 5
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.RegisterTools$3",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/tools.go",
+      "line": 104,
+      "callers": 0,
+      "callees": 5
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.resourceHandlerFuncWrapper$1",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/resources.go",
+      "line": 20,
+      "callers": 0,
+      "callees": 4
+    }
+  ],
+  "most_called": [
+    {
+      "name": "log/slog.InfoContext",
+      "package": "log/slog",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/log/slog/logger.go",
+      "line": 295,
+      "callers": 19,
+      "callees": 0
+    },
+    {
+      "name": "log/slog.ErrorContext",
+      "package": "log/slog",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/log/slog/logger.go",
+      "line": 315,
+      "callers": 18,
+      "callees": 0
+    },
+    {
+      "name": "fmt.Sprintf",
+      "package": "fmt",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/fmt/print.go",
+      "line": 237,
+      "callers": 17,
+      "callees": 0
+    },
+    {
+      "name": "fmt.Errorf",
+      "package": "fmt",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/fmt/errors.go",
+      "line": 23,
+      "callers": 13,
+      "callees": 0
+    },
+    {
+      "name": "log/slog.WarnContext",
+      "package": "log/slog",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/log/slog/logger.go",
+      "line": 305,
+      "callers": 11,
+      "callees": 0
+    },
+    {
+      "name": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+      "package": "github.com/mark3labs/mcp-go/mcp",
+      "file": "../../../../go/pkg/mod/github.com/mark3labs/mcp-go@v0.25.0/mcp/utils.go",
+      "line": 270,
+      "callers": 9,
+      "callees": 0
+    },
+    {
+      "name": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+      "package": "github.com/mark3labs/mcp-go/mcp",
+      "file": "../../../../go/pkg/mod/github.com/mark3labs/mcp-go@v0.25.0/mcp/utils.go",
+      "line": 221,
+      "callers": 9,
+      "callees": 0
+    },
+    {
+      "name": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+      "package": "github.com/twmb/franz-go/pkg/kgo",
+      "file": "../../../../go/pkg/mod/github.com/twmb/franz-go@v1.18.1/pkg/kgo/client.go",
+      "line": 1280,
+      "callers": 7,
+      "callees": 0
+    },
+    {
+      "name": "encoding/json.Marshal",
+      "package": "encoding/json",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/encoding/json/encode.go",
+      "line": 205,
+      "callers": 7,
+      "callees": 0
+    },
+    {
+      "name": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+      "package": "github.com/twmb/franz-go/pkg/kerr",
+      "file": "../../../../go/pkg/mod/github.com/twmb/franz-go@v1.18.1/pkg/kerr/kerr.go",
+      "line": 38,
+      "callers": 7,
+      "callees": 0
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).GetClusterOverview",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 883,
+      "callers": 7,
+      "callees": 8
+    },
+    {
+      "name": "encoding/json.MarshalIndent",
+      "package": "encoding/json",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/encoding/json/encode.go",
+      "line": 221,
+      "callers": 5,
+      "callees": 0
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListConsumerGroups",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 479,
+      "callers": 5,
+      "callees": 5
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeConsumerGroup",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 548,
+      "callers": 5,
+      "callees": 7
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.handlePromptError",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/response_helpers.go",
+      "line": 40,
+      "callers": 4,
+      "callees": 2
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.createBaseResourceResponse",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/response_helpers.go",
+      "line": 97,
+      "callers": 4,
+      "callees": 1
+    },
+    {
+      "name": "github.com/twmb/franz-go/pkg/kmsg.NewMetadataRequest",
+      "package": "github.com/twmb/franz-go/pkg/kmsg",
+      "file": "../../../../go/pkg/mod/github.com/twmb/franz-go/pkg/kmsg@v1.11.2/generated.go",
+      "line": 6809,
+      "callers": 4,
+      "callees": 0
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.formatResponseHeader",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/response_helpers.go",
+      "line": 15,
+      "callers": 4,
+      "callees": 4
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).DescribeTopic",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 396,
+      "callers": 4,
+      "callees": 8
+    },
+    {
+      "name": "log/slog.Info",
+      "package": "log/slog",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/log/slog/logger.go",
+      "line": 290,
+      "callers": 4,
+      "callees": 0
+    },
+    {
+      "name": "strings.Join",
+      "package": "strings",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/strings/strings.go",
+      "line": 487,
+      "callers": 4,
+      "callees": 0
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.createSuccessResponse",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/response_helpers.go",
+      "line": 46,
+      "callers": 4,
+      "callees": 0
+    },
+    {
+      "name": "os.init",
+      "package": "os",
+      "callers": 4,
+      "callees": 0
+    },
+    {
+      "name": "github.com/tuannvm/kafka-mcp-server/mcp.handleResourceError",
+      "package": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "file": "mcp/response_helpers.go",
+      "line": 91,
+      "callers": 4,
+      "callees": 2
+    },
+    {
+      "name": "(*github.com/tuannvm/kafka-mcp-server/kafka.Client).ListTopics",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/client.go",
+      "line": 276,
+      "callers": 3,
+      "callees": 5
+    },
+    {
+      "name": "context.init",
+      "package": "context",
+      "callers": 3,
+      "callees": 0
+    },
+    {
+      "name": "strings.Fields",
+      "package": "strings",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/strings/strings.go",
+      "line": 384,
+      "callers": 3,
+      "callees": 0
+    },
+    {
+      "name": "strings.Trim",
+      "package": "strings",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/strings/strings.go",
+      "line": 982,
+      "callers": 3,
+      "callees": 0
+    },
+    {
+      "name": "fmt.Sprint",
+      "package": "fmt",
+      "file": "../../../../../../opt/homebrew/Cellar/go/1.26.0/libexec/src/fmt/print.go",
+      "line": 277,
+      "callers": 3,
+      "callees": 0
+    },
+    {
+      "name": "log/slog.init",
+      "package": "log/slog",
+      "callers": 3,
+      "callees": 0
+    }
+  ],
+  "dead_code": null,
+  "package_stats": {
+    "context": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 6,
+      "outgoing_edges": 0
+    },
+    "crypto/tls": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 1,
+      "outgoing_edges": 0
+    },
+    "encoding/json": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 13,
+      "outgoing_edges": 0
+    },
+    "fmt": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 35,
+      "outgoing_edges": 0
+    },
+    "github.com/mark3labs/mcp-go/mcp": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 26,
+      "outgoing_edges": 0
+    },
+    "github.com/mark3labs/mcp-go/server": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 6,
+      "outgoing_edges": 0
+    },
+    "github.com/tuannvm/kafka-mcp-server/cmd": {
+      "functions": 0,
+      "internal_edges": 1,
+      "incoming_edges": 0,
+      "outgoing_edges": 23
+    },
+    "github.com/tuannvm/kafka-mcp-server/config": {
+      "functions": 0,
+      "internal_edges": 1,
+      "incoming_edges": 4,
+      "outgoing_edges": 7
+    },
+    "github.com/tuannvm/kafka-mcp-server/kafka": {
+      "functions": 0,
+      "internal_edges": 4,
+      "incoming_edges": 32,
+      "outgoing_edges": 100
+    },
+    "github.com/tuannvm/kafka-mcp-server/mcp": {
+      "functions": 0,
+      "internal_edges": 40,
+      "incoming_edges": 6,
+      "outgoing_edges": 162
+    },
+    "github.com/twmb/franz-go/pkg/kerr": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 8,
+      "outgoing_edges": 0
+    },
+    "github.com/twmb/franz-go/pkg/kgo": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 32,
+      "outgoing_edges": 0
+    },
+    "github.com/twmb/franz-go/pkg/kmsg": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 16,
+      "outgoing_edges": 0
+    },
+    "github.com/twmb/franz-go/pkg/sasl": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 1,
+      "outgoing_edges": 0
+    },
+    "github.com/twmb/franz-go/pkg/sasl/plain": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 2,
+      "outgoing_edges": 0
+    },
+    "github.com/twmb/franz-go/pkg/sasl/scram": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 3,
+      "outgoing_edges": 0
+    },
+    "log/slog": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 60,
+      "outgoing_edges": 0
+    },
+    "net/url": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 4,
+      "outgoing_edges": 0
+    },
+    "os": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 6,
+      "outgoing_edges": 0
+    },
+    "os/signal": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 2,
+      "outgoing_edges": 0
+    },
+    "strconv": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 5,
+      "outgoing_edges": 0
+    },
+    "strings": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 15,
+      "outgoing_edges": 0
+    },
+    "syscall": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 1,
+      "outgoing_edges": 0
+    },
+    "time": {
+      "functions": 0,
+      "internal_edges": 0,
+      "incoming_edges": 8,
+      "outgoing_edges": 0
+    }
+  }
+}

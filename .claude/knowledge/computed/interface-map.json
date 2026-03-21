@@ -1,0 +1,67 @@
+{
+  "generated": "2026-03-20T03:16:42Z",
+  "module": "",
+  "interfaces": [
+    {
+      "name": "KafkaClient",
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "file": "kafka/interface.go",
+      "line": 10,
+      "methods": [
+        {
+          "name": "Close",
+          "signature": "func()"
+        },
+        {
+          "name": "ConsumeMessages",
+          "signature": "func(ctx context.Context, topics []string, maxMessages int) ([]github.com/tuannvm/kafka-mcp-server/kafka.Message, error)"
+        },
+        {
+          "name": "DescribeConfigs",
+          "signature": "func(ctx context.Context, resourceType github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, resourceName string, configKeys []string) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConfigsResult, error)"
+        },
+        {
+          "name": "DescribeConsumerGroup",
+          "signature": "func(ctx context.Context, groupID string, includeOffsets bool) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConsumerGroupResult, error)"
+        },
+        {
+          "name": "DescribeTopic",
+          "signature": "func(ctx context.Context, topicName string) (*github.com/tuannvm/kafka-mcp-server/kafka.TopicMetadata, error)"
+        },
+        {
+          "name": "GetClusterOverview",
+          "signature": "func(ctx context.Context) (*github.com/tuannvm/kafka-mcp-server/kafka.ClusterOverviewResult, error)"
+        },
+        {
+          "name": "ListBrokers",
+          "signature": "func(ctx context.Context) ([]string, error)"
+        },
+        {
+          "name": "ListConsumerGroups",
+          "signature": "func(ctx context.Context) ([]github.com/tuannvm/kafka-mcp-server/kafka.ConsumerGroupInfo, error)"
+        },
+        {
+          "name": "ListTopics",
+          "signature": "func(ctx context.Context) ([]string, error)"
+        },
+        {
+          "name": "ProduceMessage",
+          "signature": "func(ctx context.Context, topic string, key []byte, value []byte) error"
+        },
+        {
+          "name": "StringToResourceType",
+          "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)"
+        }
+      ],
+      "implementors": [
+        {
+          "name": "Client",
+          "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+          "file": "kafka/client.go",
+          "line": 122,
+          "pointer": true
+        }
+      ]
+    }
+  ]
+}

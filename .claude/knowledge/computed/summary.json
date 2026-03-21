@@ -1,0 +1,222 @@
+{
+  "generated": "2026-03-20T03:16:48Z",
+  "description": "Compact index of kafka-mcp-server computed knowledge artifacts. Load full artifacts for detail.",
+  "type_index": {
+    "total_types": 15,
+    "total_functions": 8,
+    "total_packages": 3,
+    "top_packages": [
+      {
+        "pkg": "kafka",
+        "structs": 11,
+        "interfaces": 1,
+        "functions": 2
+      },
+      {
+        "pkg": "mcp",
+        "structs": 0,
+        "interfaces": 0,
+        "functions": 5
+      },
+      {
+        "pkg": "config",
+        "structs": 1,
+        "interfaces": 0,
+        "functions": 1
+      }
+    ],
+    "full_artifact": "type-index.json"
+  },
+  "interface_map": {
+    "total_interfaces": 1,
+    "top_by_implementors": [
+      {
+        "name": "KafkaClient",
+        "package": "kafka",
+        "methods": 11,
+        "implementors": 1
+      }
+    ],
+    "full_artifact": "interface-map.json"
+  },
+  "internal_deps": {
+    "total_packages": 0,
+    "most_depended_on": [],
+    "most_dependencies": [],
+    "full_artifact": "internal-deps.json"
+  },
+  "git_intelligence": {
+    "period_days": 180,
+    "top_churn_files": [],
+    "top_bug_hotspots": [],
+    "full_artifact": "git-intelligence.json"
+  },
+  "api_surface": {
+    "note": "API surface artifact is small enough to load directly.",
+    "full_artifact": "api-surface.json"
+  },
+  "concurrency_map": {
+    "total_goroutines": 1,
+    "total_channels": 2,
+    "total_mutexes": 0,
+    "total_contexts": 3,
+    "packages_with_concurrency": 2,
+    "top_packages": [
+      {
+        "package": "github.com/tuannvm/kafka-mcp-server/cmd",
+        "goroutines": 1,
+        "channels": 2,
+        "mutexes": 0,
+        "contexts": 2
+      },
+      {
+        "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+        "goroutines": 0,
+        "channels": 0,
+        "mutexes": 0,
+        "contexts": 1
+      }
+    ],
+    "full_artifact": "concurrency-map.json"
+  },
+  "call_graph": {
+    "total_edges": 338,
+    "total_functions": 172,
+    "entry_points": 17,
+    "most_called_top10": [
+      {
+        "name": "log/slog.InfoContext",
+        "callers": 19
+      },
+      {
+        "name": "log/slog.ErrorContext",
+        "callers": 18
+      },
+      {
+        "name": "fmt.Sprintf",
+        "callers": 17
+      },
+      {
+        "name": "fmt.Errorf",
+        "callers": 13
+      },
+      {
+        "name": "log/slog.WarnContext",
+        "callers": 11
+      },
+      {
+        "name": "github.com/mark3labs/mcp-go/mcp.NewToolResultError",
+        "callers": 9
+      },
+      {
+        "name": "github.com/mark3labs/mcp-go/mcp.NewToolResultText",
+        "callers": 9
+      },
+      {
+        "name": "(*github.com/twmb/franz-go/pkg/kgo.Client).RequestSharded",
+        "callers": 7
+      },
+      {
+        "name": "encoding/json.Marshal",
+        "callers": 7
+      },
+      {
+        "name": "github.com/twmb/franz-go/pkg/kerr.ErrorForCode",
+        "callers": 7
+      }
+    ],
+    "top_packages_by_internal_edges": [
+      {
+        "pkg": "github.com/tuannvm/kafka-mcp-server/mcp",
+        "internal": 40,
+        "incoming": 6,
+        "outgoing": 162
+      },
+      {
+        "pkg": "github.com/tuannvm/kafka-mcp-server/kafka",
+        "internal": 4,
+        "incoming": 32,
+        "outgoing": 100
+      },
+      {
+        "pkg": "github.com/tuannvm/kafka-mcp-server/cmd",
+        "internal": 1,
+        "incoming": 0,
+        "outgoing": 23
+      },
+      {
+        "pkg": "github.com/tuannvm/kafka-mcp-server/config",
+        "internal": 1,
+        "incoming": 4,
+        "outgoing": 7
+      },
+      {
+        "pkg": "context",
+        "internal": 0,
+        "incoming": 6,
+        "outgoing": 0
+      },
+      {
+        "pkg": "crypto/tls",
+        "internal": 0,
+        "incoming": 1,
+        "outgoing": 0
+      },
+      {
+        "pkg": "encoding/json",
+        "internal": 0,
+        "incoming": 13,
+        "outgoing": 0
+      },
+      {
+        "pkg": "fmt",
+        "internal": 0,
+        "incoming": 35,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/mark3labs/mcp-go/mcp",
+        "internal": 0,
+        "incoming": 26,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/mark3labs/mcp-go/server",
+        "internal": 0,
+        "incoming": 6,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/twmb/franz-go/pkg/kerr",
+        "internal": 0,
+        "incoming": 8,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/twmb/franz-go/pkg/kgo",
+        "internal": 0,
+        "incoming": 32,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/twmb/franz-go/pkg/kmsg",
+        "internal": 0,
+        "incoming": 16,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/twmb/franz-go/pkg/sasl",
+        "internal": 0,
+        "incoming": 1,
+        "outgoing": 0
+      },
+      {
+        "pkg": "github.com/twmb/franz-go/pkg/sasl/plain",
+        "internal": 0,
+        "incoming": 2,
+        "outgoing": 0
+      }
+    ],
+    "full_artifact": "call-graph.json"
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "generated": "2026-03-20T03:16:43Z",
+  "module": "",
+  "total_types": 15,
+  "total_functions": 8,
+  "packages": [
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/config",
+      "rel_dir": "config",
+      "structs": [
+        {
+          "name": "Config",
+          "file": "config/config.go",
+          "line": 10,
+          "fields": [
+            {
+              "name": "KafkaBrokers",
+              "type": "[]string"
+            },
+            {
+              "name": "KafkaClientID",
+              "type": "string"
+            },
+            {
+              "name": "MCPTransport",
+              "type": "string"
+            },
+            {
+              "name": "SASLMechanism",
+              "type": "string"
+            },
+            {
+              "name": "SASLUser",
+              "type": "string"
+            },
+            {
+              "name": "SASLPassword",
+              "type": "string"
+            },
+            {
+              "name": "TLSEnable",
+              "type": "bool"
+            },
+            {
+              "name": "TLSInsecureSkipVerify",
+              "type": "bool"
+            }
+          ],
+          "methods": null
+        }
+      ],
+      "functions": [
+        {
+          "name": "LoadConfig",
+          "signature": "func() github.com/tuannvm/kafka-mcp-server/config.Config",
+          "file": "config/config.go",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "rel_dir": "kafka",
+      "structs": [
+        {
+          "name": "Client",
+          "file": "kafka/client.go",
+          "line": 122,
+          "fields": null,
+          "methods": [
+            {
+              "name": "ProduceMessage",
+              "signature": "func(ctx context.Context, topic string, key []byte, value []byte) error",
+              "receiver": "*T"
+            },
+            {
+              "name": "ConsumeMessages",
+              "signature": "func(ctx context.Context, topics []string, maxMessages int) ([]github.com/tuannvm/kafka-mcp-server/kafka.Message, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "ListTopics",
+              "signature": "func(ctx context.Context) ([]string, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "ListBrokers",
+              "signature": "func(ctx context.Context) ([]string, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "DescribeTopic",
+              "signature": "func(ctx context.Context, topicName string) (*github.com/tuannvm/kafka-mcp-server/kafka.TopicMetadata, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "ListConsumerGroups",
+              "signature": "func(ctx context.Context) ([]github.com/tuannvm/kafka-mcp-server/kafka.ConsumerGroupInfo, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "DescribeConsumerGroup",
+              "signature": "func(ctx context.Context, groupID string, includeOffsets bool) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConsumerGroupResult, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "DescribeConfigs",
+              "signature": "func(ctx context.Context, resourceType github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, resourceName string, configKeys []string) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConfigsResult, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "GetClusterOverview",
+              "signature": "func(ctx context.Context) (*github.com/tuannvm/kafka-mcp-server/kafka.ClusterOverviewResult, error)",
+              "receiver": "*T"
+            },
+            {
+              "name": "Close",
+              "signature": "func()",
+              "receiver": "*T"
+            },
+            {
+              "name": "StringToResourceType",
+              "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)",
+              "receiver": "*T"
+            }
+          ]
+        },
+        {
+          "name": "ClusterOverviewResult",
+          "file": "kafka/client.go",
+          "line": 109,
+          "fields": [
+            {
+              "name": "ControllerID",
+              "type": "int32",
+              "tag": "json:\"controller_id\""
+            },
+            {
+              "name": "BrokerCount",
+              "type": "int",
+              "tag": "json:\"broker_count\""
+            },
+            {
+              "name": "TopicCount",
+              "type": "int",
+              "tag": "json:\"topic_count\""
+            },
+            {
+              "name": "PartitionCount",
+              "type": "int",
+              "tag": "json:\"partition_count\""
+            },
+            {
+              "name": "UnderReplicatedPartitionsCount",
+              "type": "int",
+              "tag": "json:\"under_replicated_partitions_count\""
+            },
+            {
+              "name": "OfflinePartitionsCount",
+              "type": "int",
+              "tag": "json:\"offline_partitions_count\""
+            },
+            {
+              "name": "OfflineBrokerIDs",
+              "type": "[]int32",
+              "tag": "json:\"offline_broker_ids,omitempty\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "ConfigEntry",
+          "file": "kafka/client.go",
+          "line": 89,
+          "fields": [
+            {
+              "name": "Name",
+              "type": "string",
+              "tag": "json:\"name\""
+            },
+            {
+              "name": "Value",
+              "type": "string",
+              "tag": "json:\"value,omitempty\""
+            },
+            {
+              "name": "IsDefault",
+              "type": "bool",
+              "tag": "json:\"is_default\""
+            },
+            {
+              "name": "IsReadOnly",
+              "type": "bool",
+              "tag": "json:\"is_read_only\""
+            },
+            {
+              "name": "IsSensitive",
+              "type": "bool",
+              "tag": "json:\"is_sensitive\""
+            },
+            {
+              "name": "Source",
+              "type": "string",
+              "tag": "json:\"source\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "ConsumerGroupInfo",
+          "file": "kafka/client.go",
+          "line": 50,
+          "fields": [
+            {
+              "name": "GroupID",
+              "type": "string",
+              "tag": "json:\"group_id\""
+            },
+            {
+              "name": "State",
+              "type": "string",
+              "tag": "json:\"state\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "DescribeConfigsResult",
+          "file": "kafka/client.go",
+          "line": 100,
+          "fields": [
+            {
+              "name": "ResourceType",
+              "type": "string",
+              "tag": "json:\"resource_type\""
+            },
+            {
+              "name": "ResourceName",
+              "type": "string",
+              "tag": "json:\"resource_name\""
+            },
+            {
+              "name": "Configs",
+              "type": "[]github.com/tuannvm/kafka-mcp-server/kafka.ConfigEntry",
+              "tag": "json:\"configs\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "DescribeConsumerGroupResult",
+          "file": "kafka/client.go",
+          "line": 58,
+          "fields": [
+            {
+              "name": "GroupID",
+              "type": "string",
+              "tag": "json:\"group_id\""
+            },
+            {
+              "name": "State",
+              "type": "string",
+              "tag": "json:\"state\""
+            },
+            {
+              "name": "ProtocolType",
+              "type": "string",
+              "tag": "json:\"protocol_type\""
+            },
+            {
+              "name": "Protocol",
+              "type": "string",
+              "tag": "json:\"protocol\""
+            },
+            {
+              "name": "Members",
+              "type": "[]github.com/tuannvm/kafka-mcp-server/kafka.GroupMemberInfo",
+              "tag": "json:\"members\""
+            },
+            {
+              "name": "Offsets",
+              "type": "[]github.com/tuannvm/kafka-mcp-server/kafka.PartitionOffsetInfo",
+              "tag": "json:\"offsets,omitempty\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "GroupMemberInfo",
+          "file": "kafka/client.go",
+          "line": 71,
+          "fields": [
+            {
+              "name": "MemberID",
+              "type": "string",
+              "tag": "json:\"member_id\""
+            },
+            {
+              "name": "ClientID",
+              "type": "string",
+              "tag": "json:\"client_id\""
+            },
+            {
+              "name": "ClientHost",
+              "type": "string",
+              "tag": "json:\"client_host\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "Message",
+          "file": "kafka/client.go",
+          "line": 21,
+          "fields": [
+            {
+              "name": "Topic",
+              "type": "string",
+              "tag": "json:\"topic\""
+            },
+            {
+              "name": "Partition",
+              "type": "int32",
+              "tag": "json:\"partition\""
+            },
+            {
+              "name": "Offset",
+              "type": "int64",
+              "tag": "json:\"offset\""
+            },
+            {
+              "name": "Key",
+              "type": "string",
+              "tag": "json:\"key\""
+            },
+            {
+              "name": "Value",
+              "type": "string",
+              "tag": "json:\"value\""
+            },
+            {
+              "name": "Timestamp",
+              "type": "int64",
+              "tag": "json:\"timestamp\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "PartitionMetadata",
+          "file": "kafka/client.go",
+          "line": 40,
+          "fields": [
+            {
+              "name": "PartitionID",
+              "type": "int32",
+              "tag": "json:\"partition_id\""
+            },
+            {
+              "name": "Leader",
+              "type": "int32",
+              "tag": "json:\"leader\""
+            },
+            {
+              "name": "Replicas",
+              "type": "[]int32",
+              "tag": "json:\"replicas\""
+            },
+            {
+              "name": "ISR",
+              "type": "[]int32",
+              "tag": "json:\"isr\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "PartitionOffsetInfo",
+          "file": "kafka/client.go",
+          "line": 78,
+          "fields": [
+            {
+              "name": "Topic",
+              "type": "string",
+              "tag": "json:\"topic\""
+            },
+            {
+              "name": "Partition",
+              "type": "int32",
+              "tag": "json:\"partition\""
+            },
+            {
+              "name": "CommitOffset",
+              "type": "int64",
+              "tag": "json:\"commit_offset\""
+            },
+            {
+              "name": "Lag",
+              "type": "int64",
+              "tag": "json:\"lag\""
+            },
+            {
+              "name": "Metadata",
+              "type": "string",
+              "tag": "json:\"metadata,omitempty\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        },
+        {
+          "name": "TopicMetadata",
+          "file": "kafka/client.go",
+          "line": 31,
+          "fields": [
+            {
+              "name": "TopicName",
+              "type": "string",
+              "tag": "json:\"topic_name\""
+            },
+            {
+              "name": "Partitions",
+              "type": "[]github.com/tuannvm/kafka-mcp-server/kafka.PartitionMetadata",
+              "tag": "json:\"partitions\""
+            },
+            {
+              "name": "IsInternal",
+              "type": "bool",
+              "tag": "json:\"is_internal\""
+            },
+            {
+              "name": "ErrorCode",
+              "type": "int16",
+              "tag": "json:\"error_code,omitempty\""
+            },
+            {
+              "name": "ErrorMessage",
+              "type": "string",
+              "tag": "json:\"error_message,omitempty\""
+            }
+          ],
+          "methods": null
+        }
+      ],
+      "interfaces": [
+        {
+          "name": "KafkaClient",
+          "file": "kafka/interface.go",
+          "line": 10,
+          "methods": [
+            {
+              "name": "Close",
+              "signature": "func()",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "ConsumeMessages",
+              "signature": "func(ctx context.Context, topics []string, maxMessages int) ([]github.com/tuannvm/kafka-mcp-server/kafka.Message, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "DescribeConfigs",
+              "signature": "func(ctx context.Context, resourceType github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, resourceName string, configKeys []string) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConfigsResult, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "DescribeConsumerGroup",
+              "signature": "func(ctx context.Context, groupID string, includeOffsets bool) (*github.com/tuannvm/kafka-mcp-server/kafka.DescribeConsumerGroupResult, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "DescribeTopic",
+              "signature": "func(ctx context.Context, topicName string) (*github.com/tuannvm/kafka-mcp-server/kafka.TopicMetadata, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "GetClusterOverview",
+              "signature": "func(ctx context.Context) (*github.com/tuannvm/kafka-mcp-server/kafka.ClusterOverviewResult, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "ListBrokers",
+              "signature": "func(ctx context.Context) ([]string, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "ListConsumerGroups",
+              "signature": "func(ctx context.Context) ([]github.com/tuannvm/kafka-mcp-server/kafka.ConsumerGroupInfo, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "ListTopics",
+              "signature": "func(ctx context.Context) ([]string, error)",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "ProduceMessage",
+              "signature": "func(ctx context.Context, topic string, key []byte, value []byte) error",
+              "file": "",
+              "line": 0
+            },
+            {
+              "name": "StringToResourceType",
+              "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)",
+              "file": "",
+              "line": 0
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "NewClient",
+          "signature": "func(cfg github.com/tuannvm/kafka-mcp-server/config.Config) (*github.com/tuannvm/kafka-mcp-server/kafka.Client, error)",
+          "file": "kafka/client.go",
+          "line": 127
+        },
+        {
+          "name": "StringToResourceType",
+          "signature": "func(resourceTypeStr string) (github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType, error)",
+          "file": "kafka/resource_types.go",
+          "line": 23
+        }
+      ],
+      "constants": [
+        {
+          "name": "ConfigResourceTypeBroker",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "4"
+        },
+        {
+          "name": "ConfigResourceTypeClientQuota",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "7"
+        },
+        {
+          "name": "ConfigResourceTypeGroup",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "3"
+        },
+        {
+          "name": "ConfigResourceTypeTopic",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "2"
+        },
+        {
+          "name": "ConfigResourceTypeUnknown",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "0"
+        },
+        {
+          "name": "ConfigResourceTypeUser",
+          "type": "github.com/tuannvm/kafka-mcp-server/kafka.ConfigResourceType",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "path": "github.com/tuannvm/kafka-mcp-server/mcp",
+      "rel_dir": "mcp",
+      "functions": [
+        {
+          "name": "NewMCPServer",
+          "signature": "func(name string, version string) *github.com/mark3labs/mcp-go/server.MCPServer",
+          "file": "mcp/server.go",
+          "line": 14
+        },
+        {
+          "name": "RegisterPrompts",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient)",
+          "file": "mcp/prompts.go",
+          "line": 17
+        },
+        {
+          "name": "RegisterResources",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient)",
+          "file": "mcp/resources.go",
+          "line": 37
+        },
+        {
+          "name": "RegisterTools",
+          "signature": "func(s *github.com/mark3labs/mcp-go/server.MCPServer, kafkaClient github.com/tuannvm/kafka-mcp-server/kafka.KafkaClient, cfg github.com/tuannvm/kafka-mcp-server/config.Config)",
+          "file": "mcp/tools.go",
+          "line": 17
+        },
+        {
+          "name": "Start",
+          "signature": "func(ctx context.Context, s *github.com/mark3labs/mcp-go/server.MCPServer, cfg github.com/tuannvm/kafka-mcp-server/config.Config) error",
+          "file": "mcp/server.go",
+          "line": 26
+        }
+      ]
+    }
+  ]
+}
