@@ -1,8 +1,24 @@
 {
-  "generated": "2026-03-20T03:16:46Z",
+  "generated": "2026-03-23T00:00:00Z",
   "period_days": 180,
-  "file_churn": [],
-  "bug_hotspots": [],
-  "co_change_coupling": [],
-  "directory_ownership": []
+  "since": "2025-09-24",
+  "recent_activity": {
+    "total_commits": 1,
+    "unique_authors": 1,
+    "fix_bug_commits": 0,
+    "first_commit_date": "2026-03-20",
+    "last_commit_date": "2026-03-20",
+    "commits_per_month": {
+      "2026-03": 1
+    }
+  },
+  "top_authors": [
+    {"author": "Mian Leow", "commits": 1}
+  ],
+  "file_churn": [
+    {"file": "CLAUDE.md", "commits": 1},    {"file": ".claude/scripts/internal-deps.go", "commits": 1},    {"file": ".claude/scripts/go.sum", "commits": 1},    {"file": ".claude/scripts/go.mod", "commits": 1},    {"file": ".claude/scripts/generate-summary.py", "commits": 1},    {"file": ".claude/scripts/generate-git-intelligence.sh", "commits": 1},    {"file": ".claude/scripts/generate-claude-knowledge.sh", "commits": 1},    {"file": ".claude/scripts/extract-types.go", "commits": 1},    {"file": ".claude/scripts/extract-interfaces.go", "commits": 1},    {"file": ".claude/scripts/extract-concurrency.go", "commits": 1},    {"file": ".claude/scripts/extract-call-graph.go", "commits": 1},    {"file": ".claude/scripts/extract-api-surface.go", "commits": 1},    {"file": ".claude/knowledge/review-rules.yml", "commits": 1},    {"file": ".claude/knowledge/conventions.yml", "commits": 1},    {"file": ".claude/knowledge/computed/type-index.json", "commits": 1},    {"file": ".claude/knowledge/computed/summary.json", "commits": 1},    {"file": ".claude/knowledge/computed/meta.yml", "commits": 1},    {"file": ".claude/knowledge/computed/internal-deps.json", "commits": 1},    {"file": ".claude/knowledge/computed/interface-map.json", "commits": 1},    {"file": ".claude/knowledge/computed/go-mod-graph.txt", "commits": 1},    {"file": ".claude/knowledge/computed/git-intelligence.json", "commits": 1},    {"file": ".claude/knowledge/computed/concurrency-map.json", "commits": 1},    {"file": ".claude/knowledge/computed/call-graph.json", "commits": 1},    {"file": ".claude/knowledge/computed/api-surface.json", "commits": 1},    {"file": ".claude/knowledge/adrs/004-stdio-transport-first.md", "commits": 1},    {"file": ".claude/knowledge/adrs/003-interface-based-kafka-abstraction.md", "commits": 1},    {"file": ".claude/knowledge/adrs/002-franz-go-kafka-client.md", "commits": 1},    {"file": ".claude/knowledge/adrs/001-mcp-protocol-implementation.md", "commits": 1}
+  ],
+  "bug_hotspots": [
+
+  ]
 }
