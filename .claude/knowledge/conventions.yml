@@ -1,0 +1,73 @@
+# conventions.yml — Coding and architecture conventions for kafka-mcp-server
+
+conventions:
+  - id: mcp_architecture
+    description: >
+      MCP primitives have distinct roles: Tools perform actions or fetch on-demand data
+      (produce_message, consume_messages, describe_topic, etc.). Resources provide
+      read-only monitoring data (cluster overview, health check, URP report, consumer lag).
+      Prompts guide LLM behavior with formatted markdown reports. New tools are registered
+      in mcp/tools.go via RegisterTools(), resources in mcp/resources.go via RegisterResources(),
+      prompts in mcp/prompts.go via RegisterPrompts(). All registration functions take
+      *server.MCPServer and kafka.KafkaClient.
+    files:
+      - mcp/tools.go
+      - mcp/resources.go
+      - mcp/prompts.go
+      - mcp/server.go
+
+  - id: kafka_client
+    description: >
+      All Kafka operations are abstracted behind the kafka.KafkaClient interface
+      (kafka/interface.go). The franz-go implementation lives in kafka/client.go.
+      New Kafka operations must be added to the interface first, then implemented
+      in client.go. SASL (PLAIN, SCRAM-SHA-256/512) and TLS are configured in
+      NewClient() based on config.Config. Most metadata operations use
+      kgo.Client.RequestSharded() which fans out to all brokers. The Client struct
+      wraps *kgo.Client and includes a compile-time interface check:
+      var _ KafkaClient = (*Client)(nil).
+    files:
+      - kafka/interface.go
+      - kafka/client.go
+      - kafka/resource_types.go
+
+  - id: transport
+    description: >
+      STDIO is the default and only implemented transport (MCP standard, compatible
+      with Claude Desktop). HTTP/SSE transport is planned but returns an error.
+      Transport is selected via MCP_TRANSPORT env var. The Start() function in
+      mcp/server.go switches on transport type.
+    files:
+      - mcp/server.go
+      - config/config.go
+
+  - id: security
+    description: >
+      SASL mechanisms (plain, scram-sha-256, scram-sha-512) configured via env vars.
+      TLS with optional InsecureSkipVerify. No secrets in code — all auth via
+      KAFKA_SASL_USER, KAFKA_SASL_PASSWORD, KAFKA_TLS_ENABLE env vars.
+      Input validation in tool handlers checks required parameters and returns
+      mcp.NewToolResultError() for invalid input.
+    files:
+      - kafka/client.go
+      - config/config.go
+      - mcp/tools.go
+
+  - id: testing
+    description: >
+      Integration tests use testcontainers-go/modules/kafka (requires Docker).
+      Set SKIP_KAFKA_TESTS=true for unit-only runs. Config tests are pure unit
+      tests with no external dependencies. The KafkaClient interface enables
+      mock-based testing of MCP tool/resource handlers.
+    files:
+      - kafka/client_test.go
+      - config/config_test.go
+
+  - id: configuration
+    description: >
+      All configuration via environment variables with sensible defaults.
+      config.LoadConfig() reads env vars and returns Config struct (no error).
+      Pattern: getEnv(key, fallback) helper. New env vars must have defaults
+      and be documented in CLAUDE.md and README.md.
+    files:
+      - config/config.go

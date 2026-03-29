@@ -1,0 +1,35 @@
+# review-rules.yml — Review checks for kafka-mcp-server PRs
+
+rules:
+  - scope: global
+    checks:
+      - run: make test
+      - run: make lint
+      - description: "Ensure no secrets or credentials are committed"
+
+  - scope: kafka/
+    checks:
+      - description: "Interface changes in interface.go affect all tool/resource/prompt handlers"
+      - description: "New KafkaClient methods must be added to interface.go first, then implemented in client.go"
+      - description: "Client changes that touch Kafka protocol need integration test coverage"
+      - description: "SASL/TLS config changes need manual verification against a secured cluster"
+      - description: "resource_types.go changes must update both String() and StringToResourceType()"
+
+  - scope: mcp/
+    checks:
+      - description: "New tools must be registered in RegisterTools() in tools.go"
+      - description: "New resources must be registered in RegisterResources() in resources.go"
+      - description: "New prompts must be registered in RegisterPrompts() in prompts.go"
+      - description: "Resources must be read-only — no Kafka writes from resource handlers"
+      - description: "Prompts should guide LLM interpretation, not execute actions"
+      - description: "Tool handlers must validate required parameters and return mcp.NewToolResultError() for invalid input"
+      - description: "Tool handlers return mcp.NewToolResultError() for Kafka errors, not Go errors"
+
+  - scope: config/
+    checks:
+      - description: "New env vars need defaults in LoadConfig() and documentation in CLAUDE.md"
+      - description: "Boolean env vars must use strconv.ParseBool for consistency"
+
+  - scope: cmd/
+    checks:
+      - description: "main.go should remain thin — delegate to config, kafka, and mcp packages"

@@ -1,0 +1,16 @@
+# Claude knowledge layer metadata
+generated: 2026-03-23T00:00:00Z
+source_commit: 18da27df5a066e4400ceccd4dc42015d2010d975
+stale_if_older_than: 7d
+artifacts:
+  api-surface.json: { bytes: 7099, tokens: ~1774 }
+  call-graph.json: { bytes: 121185, tokens: ~30296 }
+  concurrency-map.json: { bytes: 1362, tokens: ~340 }
+  git-intelligence.json: { bytes: 2412, tokens: ~603 }
+  interface-map.json: { bytes: 2459, tokens: ~614 }
+  internal-deps.json: { bytes: 124, tokens: ~31 }
+  summary.json: { bytes: 5036, tokens: ~1259 }
+  type-index.json: { bytes: 20513, tokens: ~5128 }
+  go-mod-graph.txt: { bytes: 35349, tokens: ~8837 }
+total_bytes: 193290
+total_tokens: ~48322

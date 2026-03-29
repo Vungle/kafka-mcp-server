@@ -1,0 +1,72 @@
+{
+  "generated": "2026-03-20T03:16:47Z",
+  "module": "",
+  "summary": {
+    "total_goroutines": 1,
+    "total_channels": 2,
+    "total_mutexes": 0,
+    "total_contexts": 3,
+    "packages_with_concurrency": 2
+  },
+  "goroutines": [
+    {
+      "file": "cmd/main.go",
+      "line": 26,
+      "function": "main",
+      "expr": "func literal"
+    }
+  ],
+  "channels": [
+    {
+      "file": "cmd/main.go",
+      "line": 24,
+      "name": "",
+      "type": "os.Signal",
+      "kind": "make"
+    },
+    {
+      "file": "cmd/main.go",
+      "line": 27,
+      "name": "sigCh",
+      "type": "",
+      "kind": "receive"
+    }
+  ],
+  "mutexes": null,
+  "contexts": [
+    {
+      "file": "kafka/client.go",
+      "line": 198,
+      "function": "NewClient",
+      "pattern": "Background"
+    },
+    {
+      "file": "cmd/main.go",
+      "line": 20,
+      "function": "main",
+      "pattern": "WithCancel"
+    },
+    {
+      "file": "cmd/main.go",
+      "line": 20,
+      "function": "main",
+      "pattern": "Background"
+    }
+  ],
+  "package_summary": [
+    {
+      "package": "github.com/tuannvm/kafka-mcp-server/cmd",
+      "goroutines": 1,
+      "channels": 2,
+      "mutexes": 0,
+      "contexts": 2
+    },
+    {
+      "package": "github.com/tuannvm/kafka-mcp-server/kafka",
+      "goroutines": 0,
+      "channels": 0,
+      "mutexes": 0,
+      "contexts": 1
+    }
+  ]
+}
